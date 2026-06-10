@@ -8,6 +8,11 @@ categories:
             repo_url: https://github.com/InseeFrLab/onyxia
             description: Managed data science workbench environment based on Onyxia.
             logo: onyxia.svg
+          - name: Onyxia Janitor
+            homepage_url: https://github.com/statisticsnorway/onyxia-janitor
+            repo_url: https://github.com/statisticsnorway/onyxia-janitor
+            description: Manages services deployed into Onyxia through scheduled actions such as notification, uninstall and helm value updates.
+            logo: ssb.svg
           - name: Oauth2proxy
             homepage_url: https://oauth2-proxy.github.io/oauth2-proxy/
             description: OAuth2/OIDC authentication proxy for upstream services.
