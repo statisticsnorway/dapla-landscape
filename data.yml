@@ -6,8 +6,13 @@ categories:
           - name: Dapla Lab / Onyxia
             homepage_url: https://www.onyxia.sh/
             repo_url: https://github.com/InseeFrLab/onyxia
-            description: Managed data science workbench environment based on Onyxia.
+            description: Web-based data science workbench for launching tools and services. Dapla Lab is Statistics Norway instance powered by Onyxia.
             logo: onyxia.svg
+          - name: Onyxia Janitor
+            homepage_url: https://github.com/statisticsnorway/onyxia-janitor
+            repo_url: https://github.com/statisticsnorway/onyxia-janitor
+            description: Manages services deployed into Onyxia through scheduled actions such as notification, uninstall and helm value updates.
+            logo: ssb.svg
           - name: Oauth2proxy
             homepage_url: https://oauth2-proxy.github.io/oauth2-proxy/
             description: OAuth2/OIDC authentication proxy for upstream services.
@@ -22,7 +27,7 @@ categories:
             logo: gcp.svg
           - name: Ssbucketeer
             homepage_url: https://github.com/statisticsnorway/ssbucketeer/
-            description: Annotation-based operator for GCS bucket mounting (via Google Cloud Storage FUSE) in Kubernetes applications.
+            description: Kubernetes operator that mounts Google Cloud Storage buckets into applications based on annotations.
             logo: ssb.svg
 
       - name: Services
@@ -41,24 +46,24 @@ categories:
             logo: jdemetra.png
           - name: Self developed applications
             homepage_url: https://manual.dapla.ssb.no/statistikkere/datadoc-editor.html
-            description: Internal applications built and maintained by product teams.
+            description: Internal applications built and maintained by SSB product teams for platform-specific workflows.
             logo: ssb.svg
 
       - name: Metadata
         items:
           - name: Datadoc
             homepage_url: https://manual.dapla.ssb.no/statistikkere/datadoc.html
-            description: Document datasets in one place and links them directly to the data.
+            description: Tool for documenting datasets in one place and linking metadata directly to the data.
             logo: ssb.svg
             repo_url: https://github.com/statisticsnorway/datadoc-editor
           - name: Klass
             homepage_url: https://manual.dapla.ssb.no/statistikkere/klass.html
-            description: System for documenting code systems, including classifications and code lists.
+            description: System for managing classifications, code lists, and related metadata.
             logo: ssb.svg
             repo_url: https://github.com/statisticsnorway/klass
           - name: Vardef
             homepage_url: https://manual.dapla.ssb.no/statistikkere/vardef.html
-            description: System for documenting variables in one place for consistent reuse and maintenance.
+            description: System for documenting variables consistently so they can be reused and maintained across datasets.
             logo: ssb.svg
             repo_url: https://github.com/statisticsnorway/vardef
       - name: Auth
@@ -69,11 +74,11 @@ categories:
             logo: keycloak.png
           - name: Keycloakerator
             homepage_url: https://github.com/statisticsnorway/keycloakerator
-            description: Dynamic Keycloak client provisioning through Kubernetes CRDs
+            description: Dynamically provisions Keycloak clients using Kubernetes custom resources.
             logo: ssb.svg
           - name: LabID
             homepage_url: https://github.com/statisticsnorway/labid
-            description: Signed Kubernetes JWT token exchange service.
+            description: Service for exchanging signed Kubernetes JWT tokens, used to integrate platform services with authentication.
             logo: ssb.svg
 
   - name: Application platform
